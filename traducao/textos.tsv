@@ -1,0 +1,455 @@
+arquivo	id	en	pt
+game	Leaderboards	Standings	Classificação
+game	LeaderboardsSteam	Leaderboards	Placares
+game	Achievements	Triumphs	Triunfos
+game	AchievementsSteam	Achievements	Conquistas
+game	HelpOptions	Help & Options	Ajuda e opções
+game	UnlockGame	Unlock Full Game	Desbloquear jogo completo
+game	Download	Download Content	Baixar conteúdo
+game	Return	Quit to Desktop	Sair do jogo
+game	Resume	Resume Game	Voltar ao jogo
+game	Save	Save Game	Salvar jogo
+game	Exit	Exit Game	Sair da fase
+game	HowToPlay	How to Play	Como jogar
+game	Controls	Controls	Controles
+game	Settings	Settings	Configurações
+game	Credits	Credits	Créditos
+game	About	About	Sobre
+game	Loading	Loading . . .	Carregando . . .
+game	PauseMenu	Paused	Pausa
+game	PressStart	Press START	Aperte START
+game	Play	Play Game	Jogar
+game	NewGame	New Game	Novo jogo
+game	ContinueGame	Continue	Continuar
+game	LoadLevel	Load Level	Escolher fase
+game	BackToMain	Main Menu	Menu principal
+game	Level01	Crash Site	Local da Queda
+game	Level02	Bulb Valley	Vale dos Bulbos
+game	Level03	Chaindown	Acerto de Correntes
+game	Level04	Dirtlands	Terras de Poeira
+game	Level05	Looferland	Looferlândia
+game	Level06	Mesas	Planaltos
+game	Level07	Beetull Smash!	Beetull Esmaga!
+game	Level08	Planet Maw	Planeta Maw
+game	Level09	Deleted Scene\nBrute Force	Cena excluída\nForça Bruta
+game	Level10	Deleted Scene\nRiver Redirect	Cena excluída\nDesvio do Rio
+game	Level11	Deleted Scene\nSpeeder Lane	Cena excluída\nVia Expressa
+game	Level01_Name	Crash Site	Local da Queda
+game	Level02_Name	Bulb Valley	Vale dos Bulbos
+game	Level03_Name	Chaindown	Acerto de Correntes
+game	Level04_Name	Dirtlands	Terras de Poeira
+game	Level05_Name	Looferland	Looferlândia
+game	Level06_Name	Mesas	Planaltos
+game	Level07_Name	Beetull Smash!	Beetull Esmaga!
+game	Level08_Name	Planet Maw	Planeta Maw
+game	Level09_Name	Brute Force	Força Bruta
+game	Level10_Name	River Redirect	Desvio do Rio
+game	Level11_Name	Speeder Lane	Via Expressa
+game	Continue	Continue	Continuar
+game	Select	Select	Selecionar
+game	Back	Back	Voltar
+game	NextLevel	Next Level	Próxima fase
+game	Music	Music	Música
+game	Sound	Sound	Som
+game	Vibration	Vibration	Vibração
+game	Reset	Reset To Defaults	Restaurar padrões
+game	On	On	Sim
+game	Off	Off	Não
+game	ControlLeftStick	Move	Mover
+game	ControlRightStick	Rotate Camera	Girar câmera
+game	ControlA	Jump / Slam	Pular / Golpear
+game	ControlB	Attach to Object or Creature	Laçar objeto ou criatura
+game	ControlX	Attach to Maw / Toss to Maw	Laçar o Maw / Jogar para o Maw
+game	ControlStart	Pause	Pausa
+game	ViewGamer	Gamer Card	Cartão de jogador
+game	LT	LT	LT
+game	RT	RT	RT
+game	Friends	Friends	Amigos
+game	MyScore	My Score	Minha pontuação
+game	Overall	Overall	Geral
+game	Rank	Rank	Posição
+game	GamerTag	Name	Nome
+game	GamerProfile	gamer profile	perfil de jogador
+game	Score	Score	Pontos
+game	Leaderboard	Standing	Classificação
+game	LeaderboardSteam	Leaderboard	Placar
+game	1	1	1
+game	2	2	2
+game	3	3	3
+game	4	4	4
+game	5	5	5
+game	6	6	6
+game	7	7	7
+game	8	8	8
+game	9	9	9
+game	10	10	10
+game	LeadEatTotal	Overall Kg Eaten Per Minute	Total de kg devorados por minuto
+game	LeadEatLevelLife1	Crash Site: Best Kg Eaten Per Minute	Local da Queda: mais kg devorados por minuto
+game	LeadEatLevelWeek1	Crash Site: Best Kg Eaten Per Minute (Weekly)	Local da Queda: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife1	Crash Site: Best Completion Time	Local da Queda: melhor tempo
+game	LeadTimeLevelWeek1	Crash Site: Best Completion Time (Weekly)	Local da Queda: melhor tempo (semana)
+game	LeadEatLevelLife2	Bulb Valley: Best Kg Eaten Per Minute	Vale dos Bulbos: mais kg devorados por minuto
+game	LeadEatLevelWeek2	Bulb Valley: Best Kg Eaten Per Minute (Weekly)	Vale dos Bulbos: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife2	Bulb Valley: Best Completion Time	Vale dos Bulbos: melhor tempo
+game	LeadTimeLevelWeek2	Bulb Valley: Best Completion Time (Weekly)	Vale dos Bulbos: melhor tempo (semana)
+game	LeadEatLevelLife3	Chaindown: Best Kg Eaten Per Minute	Acerto de Correntes: mais kg devorados por minuto
+game	LeadEatLevelWeek3	Chaindown: Best Kg Eaten Per Minute (Weekly)	Acerto de Correntes: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife3	Chaindown: Best Completion Time	Acerto de Correntes: melhor tempo
+game	LeadTimeLevelWeek3	Chaindown: Best Completion Time (Weekly)	Acerto de Correntes: melhor tempo (semana)
+game	LeadEatLevelLife4	Dirtlands: Best Kg Eaten Per Minute	Terras de Poeira: mais kg devorados por minuto
+game	LeadEatLevelWeek4	Dirtlands: Best Kg Eaten Per Minute (Weekly)	Terras de Poeira: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife4	Dirtlands: Best Completion Time	Terras de Poeira: melhor tempo
+game	LeadTimeLevelWeek4	Dirtlands: Best Completion Time (Weekly)	Terras de Poeira: melhor tempo (semana)
+game	LeadEatLevelLife5	Looferland: Best Kg Eaten Per Minute	Looferlândia: mais kg devorados por minuto
+game	LeadEatLevelWeek5	Looferland: Best Kg Eaten Per Minute (Weekly)	Looferlândia: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife5	Looferland: Best Completion Time	Looferlândia: melhor tempo
+game	LeadTimeLevelWeek5	Looferland: Best Completion Time (Weekly)	Looferlândia: melhor tempo (semana)
+game	LeadEatLevelLife6	Mesas: Best Kg Eaten Per Minute	Planaltos: mais kg devorados por minuto
+game	LeadEatLevelWeek6	Mesas: Best Kg Eaten Per Minute (Weekly)	Planaltos: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife6	Mesas: Best Completion Time	Planaltos: melhor tempo
+game	LeadTimeLevelWeek6	Mesas: Best Completion Time (Weekly)	Planaltos: melhor tempo (semana)
+game	LeadEatLevelLife7	Beetull Smash!: Best Kg Eaten Per Minute	Beetull Esmaga!: mais kg devorados por minuto
+game	LeadEatLevelWeek7	Beetull Smash!: Best Kg Eaten Per Minute (Weekly)	Beetull Esmaga!: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife7	Beetull Smash!: Best Completion Time	Beetull Esmaga!: melhor tempo
+game	LeadTimeLevelWeek7	Beetull Smash!: Best Completion Time (Weekly)	Beetull Esmaga!: melhor tempo (semana)
+game	LeadEatLevelLife8	Planet Maw: Best Kg Eaten Per Minute	Planeta Maw: mais kg devorados por minuto
+game	LeadEatLevelWeek8	Planet Maw: Best Kg Eaten Per Minute (Weekly)	Planeta Maw: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife8	Planet Maw: Best Completion Time	Planeta Maw: melhor tempo
+game	LeadTimeLevelWeek8	Planet Maw: Best Completion Time (Weekly)	Planeta Maw: melhor tempo (semana)
+game	LeadEatLevelLife9	Brute Force: Best Kg Eaten Per Minute	Força Bruta: mais kg devorados por minuto
+game	LeadEatLevelWeek9	Brute Force: Best Kg Eaten Per Minute (Weekly)	Força Bruta: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife9	Brute Force: Best Completion Time	Força Bruta: melhor tempo
+game	LeadTimeLevelWeek9	Brute Force: Best Completion Time (Weekly)	Força Bruta: melhor tempo (semana)
+game	LeadEatLevelLife10	River Redirect: Best Kg Eaten Per Minute	Desvio do Rio: mais kg devorados por minuto
+game	LeadEatLevelWeek10	River Redirect: Best Kg Eaten Per Minute (Weekly)	Desvio do Rio: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife10	River Redirect: Best Completion Time	Desvio do Rio: melhor tempo
+game	LeadTimeLevelWeek10	River Redirect: Best Completion Time (Weekly)	Desvio do Rio: melhor tempo (semana)
+game	LeadEatLevelLife11	Speeder Lane: Best Kg Eaten Per Minute	Via Expressa: mais kg devorados por minuto
+game	LeadEatLevelWeek11	Speeder Lane: Best Kg Eaten Per Minute (Weekly)	Via Expressa: mais kg devorados por minuto (semana)
+game	LeadTimeLevelLife11	Speeder Lane: Best Completion Time	Via Expressa: melhor tempo
+game	LeadTimeLevelWeek11	Speeder Lane: Best Completion Time (Weekly)	Via Expressa: melhor tempo (semana)
+game	LeaderRank0	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank1	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank2	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank3	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank4	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank5	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank6	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank7	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank8	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderRank9	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName0	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName1	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName2	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName3	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName4	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName5	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName6	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName7	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName8	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderName9	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore0	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore1	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore2	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore3	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore4	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore5	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore6	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore7	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore8	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LeaderScore9	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	TPCopyright	Copyright © 2009 Twisted Pixel Games, LLC.  All rights reserved.	Copyright © 2009 Twisted Pixel Games, LLC.  All rights reserved.
+game	GrannyCopyright	Uses Granny Animation. Copyright © 1999-2009 by RAD Game Tools, Inc.	Uses Granny Animation. Copyright © 1999-2009 by RAD Game Tools, Inc.
+game	ForkCopyright	Uses Fork Particle Tool & SDK. Copyright © 2009 Fork Particle, Inc.	Uses Fork Particle Tool & SDK. Copyright © 2009 Fork Particle, Inc.
+game	BulletCopyright	Uses Bullet Continuous Collision Detection and Physics Library.\nCopyright © 2003-2009 Erwin Coumans.	Uses Bullet Continuous Collision Detection and Physics Library.\nCopyright © 2003-2009 Erwin Coumans.
+game	LuaCopyright	The Maw uses Lua and includes the following rights to use Lua:\nCopyright © 1994-2009 Lua.org, PUC-Rio.\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.	The Maw uses Lua and includes the following rights to use Lua:\nCopyright © 1994-2009 Lua.org, PUC-Rio.\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+game	LuabindCopyright	The Maw uses Luabind and includes the following rights to use Luabind:\nCopyright © 2009 Daniel Wallin and Arvid Norberg.\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.	The Maw uses Luabind and includes the following rights to use Luabind:\nCopyright © 2009 Daniel Wallin and Arvid Norberg.\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+game	LevelComplete	Level Complete	Fase concluída
+game	LevelTime	Completion Time	Tempo de conclusão
+game	LevelTimeValue	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LevelEaten	Kg Eaten	Kg devorados
+game	LevelEatenValue	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	LevelEatenPerMin	Kg Eaten Per Min	Kg devorados por min
+game	LevelEatenPerMinValue	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	TotalEaten	Lifetime Kg Eaten	Total de kg devorados
+game	TotalEatenValue	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	HowTo_Jump	Jump	Pular
+game	HowTo_Tug	Tug Maw	Puxar o Maw
+game	HowTo_Slam	Slam	Golpear
+game	HowTo_Spin	Hold to Spin\nRelease to Throw	Segure para girar\nSolte para arremessar
+game	HowTo_AttachCreature	Attach to Creatures	Laçar criaturas
+game	HowTo_AttachObject	Attach to Objects	Laçar objetos
+game	HowTo_AttachMaw	Attach to Maw	Laçar o Maw
+game	HowTo_Call	Call Maw	Chamar o Maw
+game	HowTo_Toss	Toss to Maw	Jogar para o Maw
+game	HowTo_Beetull	Beetull	Beetull
+game	HowTo_Bulbous	Bulbous	Bulbous
+game	HowTo_Gastro	Gastro	Gastro
+game	HowTo_Loofer	Loofer	Loofer
+game	HowTo_Pufftor	Puff-Tor	Puff-Tor
+game	SymbolButtonA	ƕ	ƕ
+game	SymbolButtonB	Ɩ	Ɩ
+game	SymbolButtonX	Ɨ	Ɨ
+game	SymbolButtonY	Ƙ	Ƙ
+game	HowTo_Dodge	Dodge	Esquivar
+game	Power_Creatures	Power Creatures	Criaturas de poder
+game	SignInChange	Sign-In Change	Mudança de login
+game	SignInChangeMsg	The primary user's sign-in status has changed.  You must go back to the title screen.	O login do perfil principal mudou. É preciso voltar à tela de título.
+game	OK	OK	OK
+game	StorageRemoved	Storage Removed	Armazenamento removido
+game	StorageRemovedMsg	Your chosen storage device has been removed.  Please choose a valid device.	O dispositivo de armazenamento escolhido foi removido. Escolha um dispositivo válido.
+game	LoadFailed	Load Failed	Falha ao carregar
+game	LoadFailedMsg	Could not load game data. Please reinsert the storage device containing your gamer profile before pressing OK.	Não foi possível carregar os dados do jogo. Reconecte o dispositivo de armazenamento que contém o seu perfil de jogador antes de apertar OK.
+game	SaveFailed	Save Failed!	Falha ao salvar!
+game	SaveFailedMsg	Could not save game data.  Please reinsert the storage device containing your gamer profile before pressing OK.	Não foi possível salvar os dados do jogo. Reconecte o dispositivo de armazenamento que contém o seu perfil de jogador antes de apertar OK.
+game	SavingMessage	Saving . . .	Salvando . . .
+game	NoGuests	Sign In Required	Login necessário
+game	NoGuestsMsg	This action is not available to guests.	Esta ação não está disponível para convidados.
+game	TrialVersionEndMessage	The adventures of Frank and Maw continue when you unlock the full game.\n\n- 8 full-featured levels with new environments, characters, and puzzles.\n\n- Unique powers and transformations for Maw each time he devours a creature from the crash.\n\n- Audience Choice Award winner from the 2008 PAX-10 showcase of independent games.\n	As aventuras de Frank e Maw continuam quando você desbloqueia o jogo completo.\n\n- 8 fases completas, com novos cenários, personagens e enigmas.\n\n- Poderes e transformações exclusivos para o Maw cada vez que ele devora uma criatura que escapou da queda.\n\n- Vencedor do prêmio do público na mostra de jogos independentes PAX-10 de 2008.\n
+game	EarnGamerPic	Congratulations!  For completing this area, you have earned a gamer picture!	Parabéns! Por concluir esta área, você ganhou uma imagem de jogador!
+game	EarnTheme	Dashboard theme unlocked!	Tema do painel desbloqueado!
+game	UpsellBackToMain	Main Menu	Menu principal
+game	UpsellBuyFullVersion	Buy Now!	Compre já!
+game	UpsellReturnToArcade	Quit to Desktop	Sair do jogo
+game	TrialEarnAchievement	You can earn Triumphs when you play the full version of the game!	Você pode ganhar Triunfos ao jogar a versão completa do jogo!
+game	TrialEarnAchievementSteam	You can earn Achievements when you play the full version of the game!	Você pode ganhar Conquistas ao jogar a versão completa do jogo!
+game	AllEaten	100% Eaten!	100% devorado!
+game	AllEatenShort	100%	100%
+game	EatenStatus	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	EatenStatusVomit	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	SnuffleCinemaText	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	StatsTitle	Stats	Estatísticas
+game	ControlY	Hold to Spin / Release to Throw	Segure: girar / Solte: arremessar
+game	LevelNameBuffer	BUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFER	BUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFER
+game	LevelIntroBuffer	BUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFER	BUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFERBUFFER
+game	RetrievingData	Retrieving Data…	Buscando dados…
+game	Extras	Extras	Extras
+game	Install	Install	Instalar
+game	GamerPicture1	Gamer Picture 1	Imagem de jogador 1
+game	GamerPicture2	Gamer Picture 2	Imagem de jogador 2
+game	Theme1	Theme	Tema
+game	GamerPicture1Unlock	Complete Crash Site to unlock	Conclua Local da Queda para desbloquear
+game	GamerPicture2Unlock	Complete Dirtlands to unlock	Conclua Terras de Poeira para desbloquear
+game	Theme1Unlock	Complete the game to unlock	Conclua o jogo para desbloquear
+game	Installing	Installing . . .	Instalando . . .
+game	InstallFailed	Install Failed	Falha na instalação
+game	InstallSucceeded	Install Succeeded	Instalação concluída
+game	InstallExists	Content Already Installed	Conteúdo já instalado
+game	NotConnected	Not Connected	Sem conexão
+game	NoOfflineLeaderboardsMsg	You must be playing the full game to view the Standings	É preciso ter o jogo completo para ver a Classificação
+game	NoOfflineLeaderboardsMsgSteam	You must be playing the full game to view the Leaderboards	É preciso ter o jogo completo para ver os Placares
+game	NoOfflineLeaderboardsLEMsg	You must sign in to Xbox LIVE to view the Leaderboards.	É preciso entrar no Xbox LIVE para ver os Placares.
+game	ConnectionProblem	Connection Problem	Problema de conexão
+game	Disconnected	You were disconnected from Xbox LIVE.	Você foi desconectado do Xbox LIVE.
+game	LBNoEntriesMyScore	You are not yet ranked on this Leaderboard.	Você ainda não está neste placar.
+game	LBNoEntriesFriends	Your friends are not yet ranked on this Leaderboard.	Seus amigos ainda não estão neste placar.
+game	LBNoEntriesOverall	No players are ranked on this Standing.	Ninguém está nesta classificação ainda.
+game	LBNoEntriesOverallSteam	No players are ranked on this Leaderboard.	Ninguém está neste placar ainda.
+game	YES	Yes	Sim
+game	NO	No	Não
+game	ConfirmQuitTitle	Exit Game	Sair da fase
+game	ConfirmQuitText	Current level progress will be lost. Are you sure you want to exit the current game session?	O progresso da fase atual será perdido. Quer mesmo sair desta partida?
+game	NotUnlockedTitle	Not Unlocked	Bloqueada
+game	NotUnlockedDesc	In order to unlock the next level, all previous levels must be completed.  Choose Continue or New Game on the Play Game menu in order to play the next uncompleted level.	Para desbloquear a próxima fase, é preciso concluir todas as anteriores. Escolha Continuar ou Novo jogo no menu Jogar para jogar a próxima fase não concluída.
+game	AchievementFailed	Achievement Failed	Falha na conquista
+game	DeviceUnavail	The selected storage device is either full or unavailable. Please ensure the storage device is connected and space is available.	O dispositivo de armazenamento escolhido está cheio ou indisponível. Verifique se ele está conectado e se há espaço livre.
+game	Retry	Retry	Tentar de novo
+game	SaveContinue	ƕ Save and continue	ƕ Salvar e continuar
+game	ContinueNoSave	Continue without saving	Continuar sem salvar
+game	ContinueNoAchiev	Continue without achievement	Continuar sem a conquista
+game	LiveUnavail	Connection to Xbox LIVE is unavailable. Your scores will not be posted to the Leaderboards.	A conexão com o Xbox LIVE não está disponível. Seus pontos não serão enviados aos Placares.
+game	PrimaryKey	Primary Key	Tecla principal
+game	SecondaryKey	Secondary Key	Tecla alternativa
+game	Defaults	Defaults	Padrões
+game	SaveSettings	Save	Salvar
+game	PressAKey	Press 'Enter' over a highlighted key to change its binding	Aperte 'Enter' sobre uma tecla destacada para trocá-la
+game	Actions	Action	Ação
+game	KeyBufferPrimary1	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferSecondary1	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferPrimary2	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferSecondary2	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferPrimary3	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferSecondary3	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferPrimary4	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferSecondary4	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferPrimary5	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	KeyBufferSecondary5	BUFFERBUFFERBUFFER	BUFFERBUFFERBUFFER
+game	None	None Set	Nenhuma
+game	UseJoystick	Use Joystick	Usar controle
+game	NoJoystick	No Joystick Found	Nenhum controle encontrado
+game	DRMLicenseAccepted	Licence Accepted	Licença aceita
+game	DRMEnjoyTheGame	Enjoy the game!	Bom jogo!
+game	DRMErrorAttemptToAuthorize	Your license does not match the hardware or platform.  A re-authorization attempt will be made.  If you have further problems please contact support@hotheadgames.com.	Sua licença não corresponde ao hardware ou à plataforma. Será feita uma nova tentativa de autorização. Se o problema continuar, escreva para support@hotheadgames.com.
+game	DRMErrorInconsistentKey	There is a problem with the key on your system.  You will need to re-enter your license.  If you have further problems please contact support@hotheadgames.com.	Há um problema com a chave no seu sistema. Será preciso digitar a licença de novo. Se o problema continuar, escreva para support@hotheadgames.com.
+game	DRMErrorLicenseExpired	Your license has expired.  You will need to enter a new one.  If you have further problems please contact support@hotheadgames.com.	Sua licença expirou. Será preciso digitar uma nova. Se o problema continuar, escreva para support@hotheadgames.com.
+game	DRMErrorUnknown	An unknown error occurred with your system.  Please contact support@hotheadgames.com.	Ocorreu um erro desconhecido no seu sistema. Escreva para support@hotheadgames.com.
+game	DRMErrorConnect	Unable to connect to the server.  The one-time authorization of your license requires a direct connection to the internet.  If you have further problems please contact support@hotheadgames.com.	Não foi possível conectar ao servidor. A autorização da licença é feita uma única vez e exige conexão direta com a internet. Se o problema continuar, escreva para support@hotheadgames.com.
+game	DRMErrorLicenseProblem	There is a problem with your license. Please contact support@hotheadgames.com.	Há um problema com a sua licença. Escreva para support@hotheadgames.com.
+game	DRMErrorLicenseServer	There is a problem with the license server. Please try again later, or contact support@hotheadgames.com if the problem persists.	Há um problema com o servidor de licenças. Tente de novo mais tarde ou escreva para support@hotheadgames.com se o problema continuar.
+game	DRMErrorLicenseEntry	The license you entered is not valid. Please check that you have entered it correctly.  If you still have problems please contact support@hotheadgames.com.	A licença digitada não é válida. Verifique se ela foi digitada corretamente. Se o problema continuar, escreva para support@hotheadgames.com.
+game	DRMErrorKeyFile	There is a problem accessing the license on your computer. Please contact support@hotheadgames.com.	Houve um problema ao acessar a licença no seu computador. Escreva para support@hotheadgames.com.
+game	DRMCURLError	There was a problem connecting to the authentication server.  Please contact support@hotheadgames.com.	Houve um problema ao conectar ao servidor de autenticação. Escreva para support@hotheadgames.com.
+game	DRMErrorSteamAuthorize	Please authorize this game using Steam.	Autorize este jogo pela Steam.
+game	NitrogenErrorConnect	Could not connect to www.playgreenhouse.com.  Please check your network and connection settings.	Não foi possível conectar a www.playgreenhouse.com. Verifique a rede e as configurações de conexão.
+game	NitrogenUpsell	Create an account at www.playgreenhouse.com to upload Triumphs to your profile.	Crie uma conta em www.playgreenhouse.com para enviar os Triunfos ao seu perfil.
+game	NitrogenAchievement0	All Growed Up	Virou Gente Grande
+game	NitrogenAchievement1	Destroyer of Yums	Destruidor de Yums
+game	NitrogenAchievement2	Energize	Energizar
+game	NitrogenAchievement3	Eyes of the Beloofer	Nos Olhos de Quem Loofer
+game	NitrogenAchievement4	You're totally MAWESOME!	Você é uma MAWravilha!
+game	NitrogenAchievement5	Ground and Pound	Pancada no Chão
+game	NitrogenAchievement6	Hard-Headed	Cabeça-Dura
+game	NitrogenAchievement7	Little Planet of Horrors	O Pequeno Planeta dos Horrores
+game	NitrogenAchievement8	Six Meals a Day	Seis Refeições por Dia
+game	NitrogenAchievement9	Tastes like Snot	Tem Gosto de Meleca
+game	NitrogenAchievement10	That's Just Gross	Que Nojo!
+game	NitrogenAchievement11	Time for BBQ	Hora do Churrasco
+game	NitrogenAchievement12	Brute Force	Força Bruta
+game	NitrogenAchievement13	River Redirect	Desvio do Rio
+game	NitrogenAchievement14	Speeder Lane	Via Expressa
+game	NitrogenAchievementDescription0	Help Maw grow for the first time.	Ajude o Maw a crescer pela primeira vez.
+game	NitrogenAchievementDescription1	Find and eat 200 Yums.	Encontre e devore 200 Yums.
+game	NitrogenAchievementDescription2	With the Bulbous power, electrify at least 50 objects and/or creatures.	Com o poder do Bulbous, eletrocute pelo menos 50 objetos e/ou criaturas.
+game	NitrogenAchievementDescription3	With the Loofer power, laser at least 125 objects and/or creatures.	Com o poder do Loofer, acerte o laser em pelo menos 125 objetos e/ou criaturas.
+game	NitrogenAchievementDescription4	Complete the entire game.	Conclua o jogo inteiro.
+game	NitrogenAchievementDescription5	With the Puff-Tor power, smash at least 50 objects and/or creatures.	Com o poder do Puff-Tor, esmague pelo menos 50 objetos e/ou criaturas.
+game	NitrogenAchievementDescription6	With the Beetull power, ram at least 50 objects and/or creatures.	Com o poder do Beetull, atropele pelo menos 50 objetos e/ou criaturas.
+game	NitrogenAchievementDescription7	Get 100% Eaten in each level.	Chegue a 100% devorado em todas as fases.
+game	NitrogenAchievementDescription8	Play during Maw's six meal times: Breakfast, Brunch, Lunch, Dunch, Dinner, and Midnight Feast.	Jogue nas seis refeições do Maw: café da manhã, brunch, almoço, almojanta, jantar e ceia.
+game	NitrogenAchievementDescription9	Find and eat 30 Gloobers.	Encontre e devore 30 Gloobers.
+game	NitrogenAchievementDescription10	Find and eat all the Snuffles.	Encontre e devore todos os Snuffles.
+game	NitrogenAchievementDescription11	With the Gastro power, flame at least 150 objects and/or creatures.	Com o poder do Gastro, incendeie pelo menos 150 objetos e/ou criaturas.
+game	NitrogenAchievementDescription12	Get 100% Eaten and Eat the Snuffle in Brute Force.	Chegue a 100% devorado e devore o Snuffle em Força Bruta.
+game	NitrogenAchievementDescription13	Get 100% Eaten and Eat the Snuffle in River Redirect.	Chegue a 100% devorado e devore o Snuffle em Desvio do Rio.
+game	NitrogenAchievementDescription14	Get 100% Eaten and Eat the Snuffle in Speeder Lane.	Chegue a 100% devorado e devore o Snuffle em Via Expressa.
+game	TriumphUnlocked	New Triumph!	Novo Triunfo!
+game	MouseSensitivity	Mouse	Mouse
+game	BadDevice	Could not find a compatible display device.	Não foi encontrado um dispositivo de vídeo compatível.
+global	DEV	Developed By	Desenvolvido por
+global		(English)	(English)
+global		(English)	(English)
+global	TPG	TWISTED PIXEL GAMES	TWISTED PIXEL GAMES
+global	JoshB	Josh Bear	Josh Bear
+global	JohnB	John Bodek	John Bodek
+global	SeanC	Sean Conway	Sean Conway
+global	AllenD	Allen Danklefsen	Allen Danklefsen
+global	AllenF	Allen Fox	Allen Fox
+global	MikeH	Mike Henry	Mike Henry
+global	DavidL	David Leung	David Leung
+global	DavidR	David Rankin	David Rankin
+global	SeanR	Sean Riley	Sean Riley
+global	MikeW	Michael Wilford	Michael Wilford
+global	SterlingW	Sterling Williams	Sterling Williams
+global	FrankW	Frank Lee Wilson	Frank Lee Wilson
+global		(English)	(English)
+global	ADD	Additional Support	Apoio adicional
+global	CherylA	Cheryl Ash	Cheryl Ash
+global	ChrisC	Chris Cobb	Chris Cobb
+global	JeromeC	Jerome Crackersack	Jerome Crackersack
+global	AndrewF	Andrew Falth	Andrew Falth
+global	JenniferF	Jennifer Fassett	Jennifer Fassett
+global	JoeP	Joe Pekar	Joe Pekar
+global	JasonS	Jason F. Smith	Jason F. Smith
+global		(English)	(English)
+global		(English)	(English)
+global	SoundDesignBy	Sound Design By	Design de som
+global	OKT	GL33k	GL33k
+global	MattChaney	Chainsaw	Chainsaw
+global	ToddSimmons	Todd Simmons	Todd Simmons
+global	MattPiersall	Matt Piersall	Matt Piersall
+global		(English)	(English)
+global	VoiceActing	Voice Performances By	Vozes
+global	ChrisSabat	Chris Sabat	Chris Sabat
+global	BrinaPalencia	Brina Palencia 	Brina Palencia 
+global		(English)	(English)
+global	MusicBy	Original Music Composed By	Música original composta por
+global	WIN	Winifred Phillips	Winifred Phillips
+global		(English)	(English)
+global	MusicProducedBy	Music Produced By	Música produzida por
+global	WAL	Winnie Waldron	Winnie Waldron
+global		(English)	(English)
+global	VocalsBy	Choir and Solo Vocals Performed By	Coral e solos vocais
+global	GEN	The Generations Productions Choir	Coral Generations Productions
+global		(English)	(English)
+global	MusicInteractivity	Music Interactivity Design by	Design de interatividade musical
+global	WINWIN	Winifred Phillips & Winnie Waldron	Winifred Phillips e Winnie Waldron
+global		(English)	(English)
+global	OutsourcingBy	Art Outsourcing Provided By	Arte terceirizada por
+global	NIK	NIKITOVA, LLC	NIKITOVA, LLC
+global	VIR	VIRTUOS	VIRTUOS
+global	DIZ	DIMENSION-Z	DIMENSION-Z
+global		(English)	(English)
+global	IntroVideo	Opening Logo Animation By	Animação do logotipo de abertura
+global	SC	SLACK CIRCUS	SLACK CIRCUS
+global	JayAllen	Jay Allen	Jay Allen
+global	RyanHaines	Ryan Haines	Ryan Haines
+global	MattCh	Chainsaw (GL33k)	Chainsaw (GL33k)
+global		(English)	(English)
+global	Website	The Maw Website Designed and Created by	Site de The Maw projetado e criado por
+global	SBS	SBS STUDIOS	SBS STUDIOS
+global	ShaneSantiago	Shane Santiago	Shane Santiago
+global	JeffWill	Jeff Will	Jeff Will
+global		(English)	(English)
+global	TNK	Special Thanks	Agradecimentos especiais
+global	MarkWilford	Mark Wilford	Mark Wilford
+global	KarenWilford	Karen Wilford	Karen Wilford
+global	WoodburnKyle	Woodburn, Kyle and Company	Woodburn, Kyle e Companhia
+global	DavidEd	David Edery	David Edery
+global	WilliamM	William Muehl	William Muehl
+global	AlexSeropian	Alex Seropian	Alex Seropian
+global	TomKang	Thomas Kang	Thomas Kang
+global	BodekFamily	The Bodek Family	Família Bodek
+global	KellyL	Kelly Little	Kelly Little
+global	RileyParents	Dan and Margaret Riley	Dan e Margaret Riley
+global	AmandaH	Amanda Henry	Amanda Henry
+global	HenryFamily	Ron and Pat Henry	Ron e Pat Henry
+global	VeniVidi	Veni Vidi Morti & Co.	Veni Vidi Morti e Cia.
+global	DarcyW	Darcy Williams	Darcy Williams
+global	SterlingFamily	Kathy, Mellynda and Lauren Williams	Kathy, Mellynda e Lauren Williams
+global	LeungFamily	Celia, Jade and Gavin Leung	Celia, Jade e Gavin Leung
+global	JasonFamily	Amy, Samantha and little brother!	Amy, Samantha e irmãozinho!
+global	ErinF	Erin Fox	Erin Fox
+global	ConwayParents	John and Madeline Conway	John e Madeline Conway
+global	ConwaySis	Shannon Bates	Shannon Bates
+global	ConwayBro	Shane Conway	Shane Conway
+global	AshleyS	Ashley Scott	Ashley Scott
+global	AndrewFamily	Tasha, Hans and Zorro	Tasha, Hans e Zorro
+global	FrankFamily	The Wilson Family	Família Wilson
+global	JamieJ	Jamie Jones	Jamie Jones
+global	FrankDogs	Harley and Quinn	Harley e Quinn
+global	JoshParents	Chuck and Sherry Bear	Chuck e Sherry Bear
+global	JoshSis	Ashley Bear	Ashley Bear
+global	MikeSis	Tina and Fritz Robinett	Tina e Fritz Robinett
+global	MaxR	Max Roahrig	Max Roahrig
+global	JayS	Jay Stuckwisch	Jay Stuckwisch
+global	JohnE	John Eckert	John Eckert
+global		(English)	(English)
+global	MEM	In Loving Memory of	Em memória de
+global	AnnieB	Annie "Christina" Bodek	Annie "Christina" Bodek
+global	DaveK	Dave Koller	Dave Koller
+global	LeungTatWah	Leung Tat Wah	Leung Tat Wah
+global		(English)	(English)
+global		(English)	(English)
+global	TransBy	Translations Provided by	Traduções fornecidas por
+global	BABEL	BABEL MEDIA	BABEL MEDIA
+global		(English)	(English)
+global	TransPrjMan	Translation Project Manager	Gerência do projeto de tradução
+global	EmiliaDeSantis	Emilia de Santis	Emilia de Santis
+global		(English)	(English)
+global	PreProdCo	Pre-Production Coordinator	Coordenação de pré-produção
+global	MathieyMontreal	Mathieu Montreal	Mathieu Montreal
+global		(English)	(English)
+global	DirSales	Director of Sales - North America	Direção de vendas - América do Norte
+global	StephenWickes	Stephen Wickes	Stephen Wickes
+global		(English)	(English)
+global	PCVersionBy	PC Version By	Versão para PC por
+global	Hothead	HOTHEAD GAMES	HOTHEAD GAMES
+global	HHmanderson	Michael Anderson	Michael Anderson
+global	HHcbrisebois	Cary Brisebois	Cary Brisebois
+global	HHmcaswell	Michael Caswell	Michael Caswell
+global	HHzcruz	Zean Cruz	Zean Cruz
+global	HHjdeyoung	Joel DeYoung	Joel DeYoung
+global	HHmng	Mark Ng	Mark Ng
+global		(English)	(English)
+global		(English)	(English)
+global		(English)	(English)

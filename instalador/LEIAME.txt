@@ -1,0 +1,40 @@
+﻿THE MAW - TRADUÇÃO PT-BR v1.0
+=============================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/TheMaw-PTBR
+
+Jogo original: The Maw, da Twisted Pixel Games (versão Steam).
+
+O QUE É TRADUZIDO
+- Menus, opções, avisos, tutoriais, nomes das fases e placares.
+- A tela de conquistas de dentro do jogo e os créditos.
+- As três fases extras (cenas excluídas).
+- A janela que abre antes do jogo (idioma, resolução, tela cheia).
+
+Continuam em inglês: as conquistas mostradas pela própria Steam (ficam
+no servidor dela), as licenças de software na tela Sobre, os nomes
+das teclas (Space, Mouse0...) e o manual em PDF.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "TheMaw.exe" (ou clique em Procurar e selecione o executável na
+   pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam. Na janela que aparece, deixe o idioma em
+   "Português" e clique em Jogar.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "The Maw - Tradução PT-BR".
+Os arquivos do jogo voltam a ser exatamente os originais.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que um arquivo
+não é da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.
